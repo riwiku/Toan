@@ -3,226 +3,226 @@
   "questions": [
     {
       "id": "toan12-xm101-p1-01-nh",
-      "q": "Hàm số F(x) là một nguyên hàm của hàm số f(x) trên khoảng K nếu",
+      "q": "Hàm số $F(x)$ là một nguyên hàm của hàm số $f(x)$ trên khoảng $K$ nếu",
       "options": [
-        "F'(x) = -f(x), ∀x ∈ K",
-        "f'(x) = F(x), ∀x ∈ K",
-        "F'(x) = f(x), ∀x ∈ K",
-        "f'(x) = -F(x), ∀x ∈ K"
+        "$F'(x) = -f(x),\\ \\forall x \\in K$",
+        "$f'(x) = F(x),\\ \\forall x \\in K$",
+        "$F'(x) = f(x),\\ \\forall x \\in K$",
+        "$f'(x) = -F(x),\\ \\forall x \\in K$"
       ],
       "ans": 2,
       "lessonId": "nguyen-ham",
       "lessonName": "Nguyên hàm",
       "level": "nb",
-      "exp": "Đáp án C. Theo định nghĩa, F(x) là nguyên hàm của f(x) trên K khi F'(x) = f(x) với mọi x ∈ K.",
+      "exp": "Đáp án C. Theo định nghĩa, $F(x)$ là nguyên hàm của $f(x)$ trên $K$ khi $F'(x) = f(x)$ với mọi $x \\in K$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-02-nh",
-      "q": "Họ nguyên hàm của hàm số f(x) = x² là",
+      "q": "Họ nguyên hàm của hàm số $f(x) = x^2$ là",
       "options": [
-        "2x³ + C.",
-        "3x² + C.",
-        "(1/3)x³ + C.",
-        "(1/2)x³ + C."
+        "$2x^3 + C$.",
+        "$3x^2 + C$.",
+        "$\\dfrac{1}{3}x^3 + C$.",
+        "$\\dfrac{1}{2}x^3 + C$."
       ],
       "ans": 2,
       "lessonId": "nguyen-ham",
       "lessonName": "Nguyên hàm",
       "level": "nb",
-      "exp": "Đáp án C. ∫ x² dx = (1/3)x³ + C.",
+      "exp": "Đáp án C. $\\displaystyle\\int x^2\\,dx = \\dfrac{1}{3}x^3 + C$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-03-nh",
-      "q": "Cho hàm số f(x) thỏa mãn f'(x) = 4 - 3sin x và f(0) = 4. Mệnh đề nào dưới đây đúng?",
+      "q": "Cho hàm số $f(x)$ thỏa mãn $f'(x) = 4 - 3\\sin x$ và $f(0) = 4$. Mệnh đề nào dưới đây đúng?",
       "options": [
-        "f(x) = 4x + 3cos x - 1.",
-        "f(x) = 4x - 3cos x + 15.",
-        "f(x) = 4x + 3cos x + 1.",
-        "f(x) = 4x - 3cos x + 7."
+        "$f(x) = 4x + 3\\cos x - 1$.",
+        "$f(x) = 4x - 3\\cos x + 15$.",
+        "$f(x) = 4x + 3\\cos x + 1$.",
+        "$f(x) = 4x - 3\\cos x + 7$."
       ],
       "ans": 2,
       "lessonId": "nguyen-ham",
       "lessonName": "Nguyên hàm",
       "level": "th",
-      "exp": "Đáp án C. f(x) = 4x + 3cos x + C. Vì f(0) = 4 nên 3 + C = 4 ⇒ C = 1.",
+      "exp": "Đáp án C. $f(x) = 4x + 3\\cos x + C$. Vì $f(0) = 4$ nên $3 + C = 4 \\Rightarrow C = 1$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-04-nh",
-      "q": "Biết ∫₁³ f(x)dx = -3. Giá trị của ∫₃¹ 2f(x)dx bằng",
+      "q": "Biết $\\displaystyle\\int_1^3 f(x)\\,dx = -3$. Giá trị của $\\displaystyle\\int_3^1 2f(x)\\,dx$ bằng",
       "options": [
-        "5.",
-        "9.",
-        "6.",
-        "3/2."
+        "$5$.",
+        "$9$.",
+        "$6$.",
+        "$\\dfrac{3}{2}$."
       ],
       "ans": 2,
       "lessonId": "tich-phan",
       "lessonName": "Tích phân",
       "level": "nb",
-      "exp": "Đáp án C. ∫₃¹ 2f(x)dx = -2 ∫₁³ f(x)dx = -2(-3) = 6.",
+      "exp": "Đáp án C. $\\displaystyle\\int_3^1 2f(x)\\,dx = -2\\int_1^3 f(x)\\,dx = -2\\cdot(-3) = 6$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-05-nh",
-      "q": "Biết F(x) = x³ là một nguyên hàm của hàm số f(x) trên ℝ. Giá trị của ∫₁² (2 + f(x))dx bằng",
+      "q": "Biết $F(x) = x^3$ là một nguyên hàm của hàm số $f(x)$ trên $\\mathbb{R}$. Giá trị của $\\displaystyle\\int_1^2 \\big(2 + f(x)\\big)\\,dx$ bằng",
       "options": [
-        "23/4.",
-        "7.",
-        "9.",
-        "15/4."
+        "$\\dfrac{23}{4}$.",
+        "$7$.",
+        "$9$.",
+        "$\\dfrac{15}{4}$."
       ],
       "ans": 2,
       "lessonId": "tich-phan",
       "lessonName": "Tích phân",
       "level": "th",
-      "exp": "Đáp án C. ∫₁² (2 + f(x))dx = [2x + F(x)]₁² = (4 + 8) - (2 + 1) = 9.",
+      "exp": "Đáp án C. $\\displaystyle\\int_1^2 \\big(2 + f(x)\\big)\\,dx = \\Big[2x + F(x)\\Big]_1^2 = (4 + 8) - (2 + 1) = 9$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-06-nh",
-      "q": "Cho ∫₀² [f(x) - 3x²]dx = 4. Tích phân ∫₀² f(x)dx bằng",
+      "q": "Cho $\\displaystyle\\int_0^2 \\big[f(x) - 3x^2\\big]\\,dx = 4$. Tích phân $\\displaystyle\\int_0^2 f(x)\\,dx$ bằng",
       "options": [
-        "8.",
-        "-4.",
-        "12.",
-        "4."
+        "$8$.",
+        "$-4$.",
+        "$12$.",
+        "$4$."
       ],
       "ans": 2,
       "lessonId": "tich-phan",
       "lessonName": "Tích phân",
       "level": "th",
-      "exp": "Đáp án C. ∫₀² f(x)dx = 4 + ∫₀² 3x²dx = 4 + [x³]₀² = 4 + 8 = 12.",
+      "exp": "Đáp án C. $\\displaystyle\\int_0^2 f(x)\\,dx = 4 + \\int_0^2 3x^2\\,dx = 4 + \\Big[x^3\\Big]_0^2 = 4 + 8 = 12$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-07-nh",
-      "q": "Cho các hàm số y = f(x), y = g(x) liên tục trên đoạn [a; b]. Diện tích hình phẳng giới hạn bởi đồ thị các hàm số y = f(x), y = g(x) và hai đường thẳng x = a, x = b là:",
+      "q": "Cho các hàm số $y = f(x)$, $y = g(x)$ liên tục trên đoạn $[a; b]$. Diện tích hình phẳng giới hạn bởi đồ thị các hàm số $y = f(x)$, $y = g(x)$ và hai đường thẳng $x = a$, $x = b$ là:",
       "options": [
-        "S = ∫ᵦᵃ |f(x) - g(x)|dx.",
-        "S = ∫ₐᵇ [g(x) - f(x)]dx.",
-        "S = ∫ᵦᵃ [f(x) - g(x)]dx.",
-        "S = ∫ₐᵇ |f(x) - g(x)|dx."
+        "$S = \\displaystyle\\int_b^a |f(x) - g(x)|\\,dx$.",
+        "$S = \\displaystyle\\int_a^b [g(x) - f(x)]\\,dx$.",
+        "$S = \\displaystyle\\int_b^a [f(x) - g(x)]\\,dx$.",
+        "$S = \\displaystyle\\int_a^b |f(x) - g(x)|\\,dx$."
       ],
       "ans": 3,
       "lessonId": "ung-dung-tich-phan",
       "lessonName": "Ứng dụng tích phân",
       "level": "nb",
-      "exp": "Đáp án D. Công thức diện tích hình phẳng là S = ∫ₐᵇ |f(x) - g(x)|dx.",
+      "exp": "Đáp án D. Công thức diện tích hình phẳng là $S = \\displaystyle\\int_a^b |f(x) - g(x)|\\,dx$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-08-nh",
-      "q": "Khi cắt vật thể bởi mặt phẳng vuông góc với trục Ox tại điểm có hoành độ x (0 ≤ x ≤ 3), ta được mặt cắt là hình vuông có cạnh √(9 - x²). Thể tích của vật thể đó bằng",
+      "q": "Khi cắt vật thể bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x$ $(0 \\le x \\le 3)$, ta được mặt cắt là hình vuông có cạnh $\\sqrt{9 - x^2}$. Thể tích của vật thể đó bằng",
       "options": [
-        "171π.",
-        "171.",
-        "18π.",
-        "18."
+        "$171\\pi$.",
+        "$171$.",
+        "$18\\pi$.",
+        "$18$."
       ],
       "ans": 3,
       "lessonId": "ung-dung-tich-phan",
       "lessonName": "Ứng dụng tích phân",
       "level": "th",
-      "exp": "Đáp án D. S(x) = 9 - x². V = ∫₀³ (9 - x²)dx = [9x - x³/3]₀³ = 27 - 9 = 18.",
+      "exp": "Đáp án D. $S(x) = 9 - x^2$. $V = \\displaystyle\\int_0^3 (9 - x^2)\\,dx = \\Big[9x - \\dfrac{x^3}{3}\\Big]_0^3 = 27 - 9 = 18$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-09-nh",
-      "q": "Trong không gian Oxyz, mặt phẳng (P) đi qua điểm A(1; 2; 3) và vuông góc với trục hoành có phương trình là",
+      "q": "Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua điểm $A(1; 2; 3)$ và vuông góc với trục hoành có phương trình là",
       "options": [
-        "3y - 2z = 0.",
-        "2y + 3z = 0.",
-        "x - 1 = 0.",
-        "x + 1 = 0."
+        "$3y - 2z = 0$.",
+        "$2y + 3z = 0$.",
+        "$x - 1 = 0$.",
+        "$x + 1 = 0$."
       ],
       "ans": 2,
       "lessonId": "phuong-trinh-mat-phang",
       "lessonName": "Phương trình mặt phẳng",
       "level": "nb",
-      "exp": "Đáp án C. Mặt phẳng vuông góc với Ox có VTPT i = (1; 0; 0) và đi qua A(1; 2; 3) nên có phương trình x - 1 = 0.",
+      "exp": "Đáp án C. Mặt phẳng vuông góc với $Ox$ có VTPT $\\vec{i} = (1; 0; 0)$ và đi qua $A(1; 2; 3)$ nên có phương trình $x - 1 = 0$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-10-nh",
-      "q": "Trong không gian Oxyz, cho mặt phẳng (P): x + y - z/3 = 1. Một vectơ pháp tuyến của mặt phẳng (P) là",
+      "q": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x + y - \\dfrac{z}{3} = 1$. Một vectơ pháp tuyến của mặt phẳng $(P)$ là",
       "options": [
-        "n = (1; 1; 3).",
-        "n = (3; 3; -1).",
-        "n = (1; 1; -3).",
-        "n = (3; 3; 1)."
+        "$\\vec{n} = (1; 1; 3)$.",
+        "$\\vec{n} = (3; 3; -1)$.",
+        "$\\vec{n} = (1; 1; -3)$.",
+        "$\\vec{n} = (3; 3; 1)$."
       ],
       "ans": 1,
       "lessonId": "phuong-trinh-mat-phang",
       "lessonName": "Phương trình mặt phẳng",
       "level": "nb",
-      "exp": "Đáp án B. Nhân 2 vế với 3: 3x + 3y - z = 3 ⇒ VTPT n = (3; 3; -1).",
+      "exp": "Đáp án B. Nhân hai vế với $3$: $3x + 3y - z = 3 \\Rightarrow$ VTPT $\\vec{n} = (3; 3; -1)$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-11-nh",
-      "q": "Trong không gian Oxyz, vectơ nào sau đây là vectơ chỉ phương của đường thẳng x = -4 + 2t, y = 7 - 3t, z = 8 - 9t?",
+      "q": "Trong không gian $Oxyz$, vectơ nào sau đây là vectơ chỉ phương của đường thẳng $\\begin{cases} x = -4 + 2t \\\\ y = 7 - 3t \\\\ z = 8 - 9t \\end{cases}$ ?",
       "options": [
-        "u₁ = (2; 3; 9).",
-        "u₂ = (-4; 7; 8).",
-        "u₃ = (4; 7; 8).",
-        "u₄ = (2; -3; -9)."
+        "$\\vec{u_1} = (2; 3; 9)$.",
+        "$\\vec{u_2} = (-4; 7; 8)$.",
+        "$\\vec{u_3} = (4; 7; 8)$.",
+        "$\\vec{u_4} = (2; -3; -9)$."
       ],
       "ans": 3,
       "lessonId": "phuong-trinh-duong-thang",
       "lessonName": "Phương trình đường thẳng",
       "level": "nb",
-      "exp": "Đáp án D. Vectơ chỉ phương là các hệ số của t: (2; -3; -9).",
+      "exp": "Đáp án D. Vectơ chỉ phương gồm các hệ số của $t$: $(2; -3; -9)$.",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p1-12-nh",
-      "q": "Trong không gian Oxyz, cho đường thẳng d: x = 1 - t, y = -7 + 2t, z = 1 + t và mặt phẳng (P): x - 2y + z - 1 = 0. Gọi β là góc giữa đường thẳng d và mặt phẳng (P). Chọn khẳng định đúng.",
+      "q": "Trong không gian $Oxyz$, cho đường thẳng $d: \\begin{cases} x = 1 - t \\\\ y = -7 + 2t \\\\ z = 1 + t \\end{cases}$ và mặt phẳng $(P): x - 2y + z - 1 = 0$. Gọi $\\beta$ là góc giữa đường thẳng $d$ và mặt phẳng $(P)$. Chọn khẳng định đúng.",
       "options": [
-        "sin β = √6 / 9.",
-        "cos β = √6 / 9.",
-        "cos β = 5√3 / 9.",
-        "sin β = -√6 / 9."
+        "$\\sin\\beta = \\dfrac{\\sqrt{6}}{9}$.",
+        "$\\cos\\beta = \\dfrac{\\sqrt{6}}{9}$.",
+        "$\\cos\\beta = \\dfrac{5\\sqrt{3}}{9}$.",
+        "$\\sin\\beta = -\\dfrac{\\sqrt{6}}{9}$."
       ],
       "ans": 0,
       "lessonId": "goc-khoang-cach",
       "lessonName": "Góc và khoảng cách trong không gian",
       "level": "th",
-      "exp": "Đáp án A. u_d = (-1; 2; 1), n_P = (1; -2; 1). sin β = |u_d · n_P| / (|u_d| |n_P|) = |-1 - 4 + 1| / (√6 · √6) = 4/6 (theo đáp án gốc mã 101: A).",
+      "exp": "Đáp án A. $\\vec{u_d} = (-1; 2; 1)$, $\\vec{n_P} = (1; -2; 1)$. $\\sin\\beta = \\dfrac{|\\vec{u_d}\\cdot\\vec{n_P}|}{|\\vec{u_d}|\\,|\\vec{n_P}|} = \\dfrac{|-1 - 4 + 1|}{\\sqrt{6}\\cdot\\sqrt{6}} = \\dfrac{4}{6}$ (theo đáp án gốc mã 101: A).",
       "part": 1,
       "source": "Đề Kiểm Tra Giữa Kì 2 Toán 12 - THPT Xuyên Mộc (Mã đề 101)"
     },
     {
       "id": "toan12-xm101-p2-01-nh",
-      "q": "Biết F(x) = 3x² + 2x - ln x + C, x ∈ (0; +∞) là nguyên hàm của hàm số f(x). Xét tính đúng sai của các mệnh đề sau:",
+      "q": "Biết $F(x) = 3x^2 + 2x - \\ln x + C$, $x \\in (0; +\\infty)$ là nguyên hàm của hàm số $f(x)$. Xét tính đúng sai của các mệnh đề sau:",
       "statements": [
         {
-          "text": "a) f(x) = 6x + 2 - 1/x, x ∈ (0; +∞).",
+          "text": "a) $f(x) = 6x + 2 - \\dfrac{1}{x}$, $x \\in (0; +\\infty)$.",
           "ans": true
         },
         {
-          "text": "b) F(1) = 3. Khi đó F(2) = 14 - ln 2.",
+          "text": "b) $F(1) = 3$. Khi đó $F(2) = 14 - \\ln 2$.",
           "ans": true
         },
         {
-          "text": "c) ∫₁² f'(x)dx = 5.",
+          "text": "c) $\\displaystyle\\int_1^2 f'(x)\\,dx = 5$.",
           "ans": false
         },
         {
-          "text": "d) Bất phương trình f(x) + 1/x - 8 < 0 có tập nghiệm là (-∞; 1).",
+          "text": "d) Bất phương trình $f(x) + \\dfrac{1}{x} - 8 \\lt 0$ có tập nghiệm là $(-\\infty; 1)$.",
           "ans": false
         }
       ],
@@ -235,22 +235,22 @@
     },
     {
       "id": "toan12-xm101-p2-02-nh",
-      "q": "Cho hàm số y = x³ + 3x² có đồ thị (C). Xét tính đúng sai của các mệnh đề sau:",
+      "q": "Cho hàm số $y = x^3 + 3x^2$ có đồ thị $(C)$. Xét tính đúng sai của các mệnh đề sau:",
       "statements": [
         {
-          "text": "a) Diện tích hình phẳng giới hạn bởi (C), trục hoành, x = -2 và trục tung là S = ∫₀⁻² |x³ + 3x²|dx.",
+          "text": "a) Diện tích hình phẳng giới hạn bởi $(C)$, trục hoành, $x = -2$ và trục tung là $S = \\displaystyle\\int_0^{-2} |x^3 + 3x^2|\\,dx$.",
           "ans": false
         },
         {
-          "text": "b) Diện tích hình phẳng giới hạn bởi hai đồ thị y = x³ + 3x², y = x + 3 và x = -3, x = 0 là S = ∫₋₃⁰ |x³ + 3x² - (x + 3)|dx.",
+          "text": "b) Diện tích hình phẳng giới hạn bởi hai đồ thị $y = x^3 + 3x^2$, $y = x + 3$ và $x = -3$, $x = 0$ là $S = \\displaystyle\\int_{-3}^0 |x^3 + 3x^2 - (x + 3)|\\,dx$.",
           "ans": true
         },
         {
-          "text": "c) Thể tích V của khối tròn xoay tạo thành khi quay hình phẳng giới hạn bởi đồ thị y = x³ + 3x², trục hoành quanh Ox là V = 792π/35.",
+          "text": "c) Thể tích $V$ của khối tròn xoay tạo thành khi quay hình phẳng giới hạn bởi đồ thị $y = x^3 + 3x^2$, trục hoành quanh $Ox$ là $V = \\dfrac{792\\pi}{35}$.",
           "ans": true
         },
         {
-          "text": "d) Khi cắt vật thể bởi mặt phẳng vuông góc với Ox tại x (-2 ≤ x ≤ 0), mặt cắt có diện tích x³ + 3x². Thể tích vật thể bằng 4.",
+          "text": "d) Khi cắt vật thể bởi mặt phẳng vuông góc với $Ox$ tại $x$ $(-2 \\le x \\le 0)$, mặt cắt có diện tích $x^3 + 3x^2$. Thể tích vật thể bằng $4$.",
           "ans": true
         }
       ],
@@ -263,22 +263,22 @@
     },
     {
       "id": "toan12-xm101-p2-03-nh",
-      "q": "Trong không gian Oxyz, cho điểm M(1; 0; 1), N(3; -1; 2) và hai mặt phẳng (Q): x + y - 3z - 5 = 0, (R): x + 2y - z - 1 = 0.",
+      "q": "Trong không gian $Oxyz$, cho điểm $M(1; 0; 1)$, $N(3; -1; 2)$ và hai mặt phẳng $(Q): x + y - 3z - 5 = 0$, $(R): x + 2y - z - 1 = 0$.",
       "statements": [
         {
-          "text": "a) Mặt phẳng (Q) có vectơ pháp tuyến là n = (1; 1; -3).",
+          "text": "a) Mặt phẳng $(Q)$ có vectơ pháp tuyến là $\\vec{n} = (1; 1; -3)$.",
           "ans": true
         },
         {
-          "text": "b) Khoảng cách từ điểm M đến mặt phẳng (R) bằng 1/√6.",
+          "text": "b) Khoảng cách từ điểm $M$ đến mặt phẳng $(R)$ bằng $\\dfrac{1}{\\sqrt{6}}$.",
           "ans": true
         },
         {
-          "text": "c) Mặt phẳng đi qua (OMN) có phương trình là x + 2y - 3z = 0.",
+          "text": "c) Mặt phẳng đi qua $(OMN)$ có phương trình là $x + 2y - 3z = 0$.",
           "ans": false
         },
         {
-          "text": "d) Mặt phẳng vuông góc với cả (Q), (R) và cách M một khoảng √30 có phương trình dạng 5x + by + cz + d = 0. Khi đó giá trị lớn nhất của b + c + d là 23.",
+          "text": "d) Mặt phẳng vuông góc với cả $(Q)$, $(R)$ và cách $M$ một khoảng $\\sqrt{30}$ có phương trình dạng $5x + by + cz + d = 0$. Khi đó giá trị lớn nhất của $b + c + d$ là $23$.",
           "ans": true
         }
       ],
@@ -291,22 +291,22 @@
     },
     {
       "id": "toan12-xm101-p2-04-nh",
-      "q": "Trong không gian Oxyz, cho mặt phẳng (P): 2x - y - 2z - 3 = 0 và đường thẳng d: (x - 1)/2 = (y + 1)/(-1) = z/(-1).",
+      "q": "Trong không gian $Oxyz$, cho mặt phẳng $(P): 2x - y - 2z - 3 = 0$ và đường thẳng $d: \\dfrac{x - 1}{2} = \\dfrac{y + 1}{-1} = \\dfrac{z}{-1}$.",
       "statements": [
         {
-          "text": "a) n = (2; -1; -1) là một vectơ chỉ phương của đường thẳng (d).",
+          "text": "a) $\\vec{n} = (2; -1; -1)$ là một vectơ chỉ phương của đường thẳng $(d)$.",
           "ans": true
         },
         {
-          "text": "b) Đường thẳng Δ qua A(1; -1; 3) song song với (P) và vuông góc với Oz có phương trình x = 1 + t, y = -1 + 2t, z = 3.",
+          "text": "b) Đường thẳng $\\Delta$ qua $A(1; -1; 3)$ song song với $(P)$ và vuông góc với $Oz$ có phương trình $\\begin{cases} x = 1 + t \\\\ y = -1 + 2t \\\\ z = 3 \\end{cases}$",
           "ans": true
         },
         {
-          "text": "c) Đường thẳng d đi qua gốc tọa độ.",
+          "text": "c) Đường thẳng $d$ đi qua gốc tọa độ.",
           "ans": false
         },
         {
-          "text": "d) Phương trình mặt phẳng (Q) chứa đường thẳng d và vuông góc với (P) là 4x - 3y + 5z - 7 = 0.",
+          "text": "d) Phương trình mặt phẳng $(Q)$ chứa đường thẳng $d$ và vuông góc với $(P)$ là $4x - 3y + 5z - 7 = 0$.",
           "ans": true
         }
       ],
@@ -319,7 +319,7 @@
     },
     {
       "id": "toan12-xm101-p3-01-nh",
-      "q": "Kí hiệu h(x) là chiều cao của một cây (m) sau khi trồng x năm. Biết sau năm đầu tiên cây cao 3 m. Trong các năm tiếp theo, cây phát triển với tốc độ h'(x) = 6/x (m/năm). Chiều cao của cây đó sau 5 năm (làm tròn đến hàng phần mười) bằng bao nhiêu mét?",
+      "q": "Kí hiệu $h(x)$ là chiều cao của một cây (m) sau khi trồng $x$ năm. Biết sau năm đầu tiên cây cao $3$ m. Trong các năm tiếp theo, cây phát triển với tốc độ $h'(x) = \\dfrac{6}{x}$ (m/năm). Chiều cao của cây đó sau $5$ năm (làm tròn đến hàng phần mười) bằng bao nhiêu mét?",
       "ans": "6,9",
       "lessonId": "nguyen-ham",
       "lessonName": "Ứng dụng nguyên hàm",
@@ -330,7 +330,7 @@
     },
     {
       "id": "toan12-xm101-p3-02-nh",
-      "q": "Một ô tô bắt đầu chuyển động nhanh dần đều với vận tốc v₁(t) = 3t (m/s). Đi được 10 giây, người lái xe phanh gấp, ô tô tiếp tục chuyển động chậm dần đều với gia tốc a = -10 (m/s²). Tính quãng đường s (m) đi được của ô tô từ lúc bắt đầu chuyển động đến khi dừng hẳn?",
+      "q": "Một ô tô bắt đầu chuyển động nhanh dần đều với vận tốc $v_1(t) = 3t$ (m/s). Đi được $10$ giây, người lái xe phanh gấp, ô tô tiếp tục chuyển động chậm dần đều với gia tốc $a = -10$ (m/s²). Tính quãng đường $s$ (m) đi được của ô tô từ lúc bắt đầu chuyển động đến khi dừng hẳn?",
       "ans": "345",
       "lessonId": "ung-dung-tich-phan",
       "lessonName": "Ứng dụng tích phân",
@@ -341,7 +341,7 @@
     },
     {
       "id": "toan12-xm101-p3-03-nh",
-      "q": "Trong không gian Oxyz, cho mặt phẳng (P): x - 2y - z - 1 = 0 và đường thẳng d: (x + 1)/2 = (y + 1)/1 = (z + 5)/1. Gọi (Q) là mặt phẳng chứa d và vuông góc với (P). Điểm M(a; b; c) là giao điểm của Δ: (x - 1)/2 = (y + 1)/1 = (z + 2)/(-2) và (Q). Tính S = (17/35)(a + b + c).",
+      "q": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x - 2y - z - 1 = 0$ và đường thẳng $d: \\dfrac{x + 1}{2} = \\dfrac{y + 1}{1} = \\dfrac{z + 5}{1}$. Gọi $(Q)$ là mặt phẳng chứa $d$ và vuông góc với $(P)$. Điểm $M(a; b; c)$ là giao điểm của $\\Delta: \\dfrac{x - 1}{2} = \\dfrac{y + 1}{1} = \\dfrac{z + 2}{-2}$ và $(Q)$. Tính $S = \\dfrac{17}{35}(a + b + c)$.",
       "ans": "-2,7",
       "lessonId": "phuong-trinh-duong-thang",
       "lessonName": "Phương trình đường thẳng",
@@ -352,7 +352,7 @@
     },
     {
       "id": "toan12-xm101-p3-04-nh",
-      "q": "Trong không gian Oxyz, cho đường thẳng d: (x - 1)/2 = (y + 1)/1 = (z + 2)/(-2) và mặt phẳng (P): x + 2y - 3z + 4 = 0, gọi Δ là hình chiếu của d lên Oxy. Tính số đo góc giữa Δ và mặt phẳng (P) (làm tròn đến đơn vị độ).",
+      "q": "Trong không gian $Oxyz$, cho đường thẳng $d: \\dfrac{x - 1}{2} = \\dfrac{y + 1}{1} = \\dfrac{z + 2}{-2}$ và mặt phẳng $(P): x + 2y - 3z + 4 = 0$, gọi $\\Delta$ là hình chiếu của $d$ lên $Oxy$. Tính số đo góc giữa $\\Delta$ và mặt phẳng $(P)$ (làm tròn đến đơn vị độ).",
       "ans": "21",
       "lessonId": "goc-khoang-cach",
       "lessonName": "Góc và khoảng cách trong không gian",
@@ -363,7 +363,7 @@
     },
     {
       "id": "toan12-xm101-p3-05-nh",
-      "q": "Một công ty đặt hàng xây dựng logo bằng gỗ và đồng. Phần bằng đồng giới hạn bởi đồ thị y = x³ - x và y = x (1 đơn vị = 1m). Giá 1 m² tấm đồng là 600000 đồng, chi phí nhân công bằng 30% giá tấm đồng, chi phí gỗ và lắp đặt cố định là 2700000 đồng. Hỏi công ty phải trả bao nhiêu triệu đồng?",
+      "q": "Một công ty đặt hàng xây dựng logo bằng gỗ và đồng. Phần bằng đồng giới hạn bởi đồ thị $y = x^3 - x$ và $y = x$ ($1$ đơn vị = $1$ m). Giá $1$ m² tấm đồng là $600\\,000$ đồng, chi phí nhân công bằng $30\\%$ giá tấm đồng, chi phí gỗ và lắp đặt cố định là $2\\,700\\,000$ đồng. Hỏi công ty phải trả bao nhiêu triệu đồng?",
       "ans": "426",
       "lessonId": "ung-dung-tich-phan",
       "lessonName": "Ứng dụng tích phân",
@@ -374,7 +374,7 @@
     },
     {
       "id": "toan12-xm101-p3-06-nh",
-      "q": "Nhóm bạn Lan làm chiếc mũ Noel có dáng một khối tròn xoay. Biết OO' = 6 cm, OA = 10 cm, OB = 20 cm, đường cong AB là một phần của parabol có đỉnh là điểm B. Tính thể tích (cm³) của chiếc mũ (làm tròn đến hàng đơn vị).",
+      "q": "Nhóm bạn Lan làm chiếc mũ Noel có dáng một khối tròn xoay. Biết $OO' = 6$ cm, $OA = 10$ cm, $OB = 20$ cm, đường cong $AB$ là một phần của parabol có đỉnh là điểm $B$. Tính thể tích (cm³) của chiếc mũ (làm tròn đến hàng đơn vị).",
       "ans": "3142",
       "lessonId": "ung-dung-tich-phan",
       "lessonName": "Ứng dụng tích phân",
