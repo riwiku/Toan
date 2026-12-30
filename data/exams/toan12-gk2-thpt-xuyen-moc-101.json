@@ -338,7 +338,8 @@
           "lessonId": "ung-dung-tich-phan",
           "lessonName": "Ứng dụng tích phân",
           "level": "vdc",
-          "exp": "Đáp án theo mã đề 101: 426."
+          "exp": "Đáp án theo mã đề 101: 426.",
+          "image": "data/images/toan12-xm101-p3-05.png"
         },
         {
           "id": "toan12-xm101-p3-06",
@@ -347,7 +348,8 @@
           "lessonId": "ung-dung-tich-phan",
           "lessonName": "Ứng dụng tích phân",
           "level": "vdc",
-          "exp": "Đáp án theo mã đề 101: 3142."
+          "exp": "Đáp án theo mã đề 101: 3142.",
+          "image": "data/images/toan12-xm101-p3-06.png"
         }
       ]
     }
